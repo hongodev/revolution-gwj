@@ -1,0 +1,516 @@
+[gd_scene format=3 uid="uid://cyt2bluop0pmj"]
+
+[ext_resource type="Texture2D" uid="uid://ci5a6u1f6h1sg" path="res://asset/art/textures/internet/y2k_concrete.png" id="1_kxdfn"]
+[ext_resource type="PackedScene" uid="uid://k81ieurh7usr" path="res://src/gameplay/player/player.tscn" id="1_re6mb"]
+
+[node name="level_prototype" type="Node2D" unique_id=1971765820]
+
+[node name="Walkable" type="Node2D" parent="." unique_id=1577192017]
+
+[node name="Background" type="Node2D" parent="Walkable" unique_id=1857812091]
+
+[node name="ColorRect4" type="ColorRect" parent="Walkable/Background" unique_id=1631361457]
+offset_left = -10584.0
+offset_top = -8539.0
+offset_right = 45964.0
+offset_bottom = 30680.0
+color = Color(0.100745924, 0.09528164, 0.08981583, 1)
+
+[node name="Floor" type="Node2D" parent="Walkable" unique_id=1320395856]
+
+[node name="ColorRect" type="ColorRect" parent="Walkable/Floor" unique_id=36716836]
+offset_left = -571.0
+offset_top = -510.0
+offset_right = 2556.0
+offset_bottom = 1022.0
+color = Color(0.68129855, 0.6532373, 0.6290646, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="Walkable/Floor" unique_id=1175106012]
+offset_left = 2479.0
+offset_top = -535.0
+offset_right = 7847.0
+offset_bottom = 5621.0
+color = Color(0.68129855, 0.6532373, 0.6290646, 1)
+
+[node name="Walls" type="Node2D" parent="Walkable" unique_id=437411986]
+
+[node name="ColorRect2" type="ColorRect" parent="Walkable/Walls" unique_id=312620417]
+offset_left = -585.0
+offset_top = -511.0
+offset_right = -475.0
+offset_bottom = 1021.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="Walkable/Walls" unique_id=2055200145]
+offset_left = 7835.0
+offset_top = -723.0
+offset_right = 7945.0
+offset_bottom = 5624.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="Walkable/Walls" unique_id=766485452]
+offset_left = 1686.0
+offset_top = -941.0
+offset_right = 2472.0
+offset_bottom = 102.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="Walkable/Walls" unique_id=1170372787]
+offset_left = 1688.0
+offset_top = 320.0
+offset_right = 2474.0
+offset_bottom = 1363.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="Walkable/Walls" unique_id=1438942135]
+offset_left = -690.0
+offset_top = -701.0
+offset_right = 7849.0
+offset_bottom = -480.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="Walkable/Walls" unique_id=1423206357]
+offset_left = -690.0
+offset_top = 999.0
+offset_right = 2464.0
+offset_bottom = 1263.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="Walkable/Walls" unique_id=1732845973]
+offset_left = 2337.0
+offset_top = 1015.0
+offset_right = 2488.0
+offset_bottom = 5596.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect15" type="ColorRect" parent="Walkable/Walls" unique_id=1983414488]
+offset_left = 2337.0
+offset_top = 2088.0
+offset_right = 6307.0
+offset_bottom = 2266.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect17" type="ColorRect" parent="Walkable/Walls" unique_id=1665015438]
+offset_left = 2471.0
+offset_top = 718.0
+offset_right = 4968.0
+offset_bottom = 901.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect18" type="ColorRect" parent="Walkable/Walls" unique_id=874321700]
+offset_left = 4846.0
+offset_top = 837.0
+offset_right = 4975.0
+offset_bottom = 1542.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect19" type="ColorRect" parent="Walkable/Walls" unique_id=364353670]
+offset_left = 4864.0
+offset_top = 1590.0
+offset_right = 4955.0
+offset_bottom = 1987.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect20" type="ColorRect" parent="Walkable/Walls" unique_id=794848113]
+offset_left = 4974.0
+offset_top = 1635.0
+offset_right = 5065.0
+offset_bottom = 2032.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect24" type="ColorRect" parent="Walkable/Walls" unique_id=1859949875]
+offset_left = 4977.0005
+offset_top = 1549.0001
+offset_right = 5068.0005
+offset_bottom = 1946.0001
+rotation = -1.054519
+scale = Vector2(0.4409078, 1.2063553)
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect21" type="ColorRect" parent="Walkable/Walls" unique_id=1822170861]
+offset_left = 5081.0
+offset_top = 1697.0
+offset_right = 5172.0
+offset_bottom = 2094.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect22" type="ColorRect" parent="Walkable/Walls" unique_id=367412229]
+offset_left = 5191.0
+offset_top = 1749.0
+offset_right = 5282.0
+offset_bottom = 2146.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect23" type="ColorRect" parent="Walkable/Walls" unique_id=1290592196]
+offset_left = 5298.0
+offset_top = 1821.0
+offset_right = 5389.0
+offset_bottom = 2218.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect16" type="ColorRect" parent="Walkable/Walls" unique_id=488163564]
+offset_left = 6836.0
+offset_top = 2058.0
+offset_right = 7935.0
+offset_bottom = 2236.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="Walkable/Walls" unique_id=1349947143]
+offset_left = -348.0
+offset_top = 650.0
+offset_right = 1435.0
+offset_bottom = 786.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect11" type="ColorRect" parent="Walkable/Walls" unique_id=1477752986]
+offset_left = -603.0
+offset_top = 147.0
+offset_right = -400.0
+offset_bottom = 420.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="Walkable/Walls" unique_id=348198435]
+offset_left = -337.0
+offset_top = -285.0
+offset_right = 1446.0
+offset_bottom = -125.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect12" type="ColorRect" parent="Walkable/Walls" unique_id=799059184]
+offset_left = 2738.0
+offset_top = -523.0
+offset_right = 3937.0
+offset_bottom = -81.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect13" type="ColorRect" parent="Walkable/Walls" unique_id=28436398]
+offset_left = 4191.0
+offset_top = -515.0
+offset_right = 5390.0
+offset_bottom = -73.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect14" type="ColorRect" parent="Walkable/Walls" unique_id=1836078640]
+offset_left = 5633.0
+offset_top = -492.0
+offset_right = 6832.0
+offset_bottom = -50.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect26" type="ColorRect" parent="Walkable/Walls" unique_id=1368733524]
+offset_left = 6822.0
+offset_top = -413.0
+offset_right = 7561.0
+offset_bottom = -235.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect27" type="ColorRect" parent="Walkable/Walls" unique_id=703130200]
+offset_left = 5126.0
+offset_top = -457.0
+offset_right = 5925.0
+offset_bottom = -269.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect28" type="ColorRect" parent="Walkable/Walls" unique_id=148540649]
+offset_left = 3674.0
+offset_top = -440.0
+offset_right = 4473.0
+offset_bottom = -250.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect29" type="ColorRect" parent="Walkable/Walls" unique_id=835621308]
+offset_left = 2524.0
+offset_top = -447.0
+offset_right = 2841.0
+offset_bottom = -304.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect30" type="ColorRect" parent="Walkable/Walls" unique_id=1108208338]
+offset_left = 2520.0
+offset_top = -587.0
+offset_right = 2692.0
+offset_bottom = -444.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="ColorRect25" type="ColorRect" parent="Walkable/Walls" unique_id=198627943]
+offset_left = 7297.0
+offset_top = -273.0
+offset_right = 7561.0
+offset_bottom = 3477.0
+color = Color(0.2943463, 0.28295165, 0.27132955, 1)
+
+[node name="WallsDepth" type="Node2D" parent="Walkable" unique_id=1557442945]
+
+[node name="ColorRect" type="ColorRect" parent="Walkable/WallsDepth" unique_id=52694482]
+offset_left = -464.0
+offset_top = -595.0
+offset_right = 1681.0
+offset_bottom = -479.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1606906503]
+offset_left = -487.0
+offset_top = 1137.0
+offset_right = 1658.0
+offset_bottom = 1253.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="Walkable/WallsDepth" unique_id=709477630]
+offset_left = 1696.0
+offset_top = 473.0
+offset_right = 2486.0
+offset_bottom = 1352.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1271646542]
+offset_left = 1680.0
+offset_top = -56.0
+offset_right = 2470.0
+offset_bottom = 106.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1969906782]
+offset_left = 2518.0
+offset_top = -631.0
+offset_right = 2689.0
+offset_bottom = -541.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="Walkable/WallsDepth" unique_id=288379714]
+offset_left = 2737.0
+offset_top = -283.0
+offset_right = 3926.0
+offset_bottom = -91.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect12" type="ColorRect" parent="Walkable/WallsDepth" unique_id=150409149]
+offset_left = 2485.0
+offset_top = 2240.0
+offset_right = 6308.0
+offset_bottom = 2432.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect14" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1741488385]
+offset_left = 2391.0
+offset_top = 862.0
+offset_right = 4842.0
+offset_bottom = 2086.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect15" type="ColorRect" parent="Walkable/WallsDepth" unique_id=362061550]
+offset_left = 7402.0
+offset_top = 1386.0
+offset_right = 7439.0
+offset_bottom = 2029.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect19" type="ColorRect" parent="Walkable/WallsDepth" unique_id=798528056]
+offset_left = 7424.0
+offset_top = 2620.0
+offset_right = 7461.0
+offset_bottom = 3263.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect16" type="ColorRect" parent="Walkable/WallsDepth" unique_id=67542227]
+offset_left = 7402.0
+offset_top = 563.0
+offset_right = 7439.0
+offset_bottom = 1206.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect17" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1397659452]
+offset_left = 7402.0
+offset_top = -256.0
+offset_right = 7439.0
+offset_bottom = 387.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect18" type="ColorRect" parent="Walkable/WallsDepth" unique_id=189646632]
+offset_left = 6846.0
+offset_top = -344.0
+offset_right = 7388.0
+offset_bottom = -311.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect20" type="ColorRect" parent="Walkable/WallsDepth" unique_id=275409509]
+offset_left = 5387.0
+offset_top = -367.0
+offset_right = 5634.0
+offset_bottom = -334.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect21" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1908031553]
+offset_left = 3937.0
+offset_top = -367.0
+offset_right = 4184.0
+offset_bottom = -334.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect22" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1254453174]
+offset_left = 2607.0
+offset_top = -375.0
+offset_right = 2745.0
+offset_bottom = -353.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect23" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1570712032]
+offset_left = 2589.0
+offset_top = -537.0
+offset_right = 2611.0
+offset_bottom = -433.0
+color = Color(0.76593035, 0.73976594, 0.72934693, 1)
+
+[node name="ColorRect13" type="ColorRect" parent="Walkable/WallsDepth" unique_id=245081660]
+offset_left = 6822.0
+offset_top = 2225.0
+offset_right = 7850.0
+offset_bottom = 2417.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="Walkable/WallsDepth" unique_id=2106092845]
+offset_left = 4198.0
+offset_top = -273.0
+offset_right = 5387.0
+offset_bottom = -81.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="Walkable/WallsDepth" unique_id=1123648827]
+offset_left = 5644.0
+offset_top = -253.0
+offset_right = 6833.0
+offset_bottom = -61.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect11" type="ColorRect" parent="Walkable/WallsDepth" unique_id=38187256]
+offset_left = 6837.0
+offset_top = -622.0
+offset_right = 8026.0
+offset_bottom = -475.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="Walkable/WallsDepth" unique_id=513611346]
+offset_left = 3939.0
+offset_top = -641.0
+offset_right = 4173.0
+offset_bottom = -479.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="Walkable/WallsDepth" unique_id=652879631]
+offset_left = 5393.0
+offset_top = -645.0
+offset_right = 5627.0
+offset_bottom = -483.0
+color = Color(0.23887342, 0.21829909, 0.2112909, 1)
+
+[node name="Interactable" type="Node2D" parent="Walkable" unique_id=914749519]
+
+[node name="ColorRect" type="ColorRect" parent="Walkable/Interactable" unique_id=1711888186]
+offset_left = 1716.0
+offset_top = 31.0
+offset_right = 1738.0
+offset_bottom = 320.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="Walkable/Interactable" unique_id=2120993099]
+offset_left = 2400.0
+offset_top = 11.0
+offset_right = 2422.0
+offset_bottom = 320.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="Walkable/Interactable" unique_id=1864912783]
+offset_left = 6296.0
+offset_top = 2215.0
+offset_right = 6842.0
+offset_bottom = 2263.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="Walkable/Interactable" unique_id=1271440539]
+offset_left = 6868.0
+offset_top = 2035.0
+offset_right = 7036.0
+offset_bottom = 2057.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="Walkable/Interactable" unique_id=1598139712]
+offset_left = 1667.0
+offset_top = -38.0
+offset_right = 1689.0
+offset_bottom = 45.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="Walkable/Interactable" unique_id=220491216]
+offset_left = 2467.0
+offset_top = -38.0
+offset_right = 2489.0
+offset_bottom = 45.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="Walkable/Interactable" unique_id=1543451390]
+offset_left = 2275.0
+offset_top = 19.0
+offset_right = 2345.0
+offset_bottom = 82.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="Walkable/Interactable" unique_id=2124355171]
+offset_left = 2841.0
+offset_top = -187.0
+offset_right = 2911.0
+offset_bottom = -124.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="Walkable/Interactable" unique_id=1476067813]
+offset_left = 4268.0
+offset_top = -186.0
+offset_right = 4338.0
+offset_bottom = -123.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="Walkable/Interactable" unique_id=1382082612]
+offset_left = 5720.0
+offset_top = -163.0
+offset_right = 5790.0
+offset_bottom = -100.0
+color = Color(0.3219956, 0.47489512, 0.8128051, 1)
+
+[node name="TextureRect" type="TextureRect" parent="Walkable" unique_id=1161231586]
+visible = false
+offset_left = -314.0
+offset_top = -466.0
+offset_right = 1470.0
+offset_bottom = 779.0
+texture = ExtResource("1_kxdfn")
+stretch_mode = 1
+
+[node name="Texts" type="Node2D" parent="." unique_id=352940285]
+
+[node name="TextEdit" type="TextEdit" parent="Texts" unique_id=459398960]
+offset_left = 1507.0
+offset_top = -154.0
+offset_right = 1681.0
+offset_bottom = -50.0
+text = "First the player learns 
+to open the door with
+the mechanic"
+
+[node name="TextEdit2" type="TextEdit" parent="Texts" unique_id=1571010205]
+offset_left = 2225.0
+offset_top = -88.0
+offset_right = 2399.0
+offset_bottom = -17.0
+text = "Second one 
+for reinforcement"
+
+[node name="TextEdit3" type="TextEdit" parent="Texts" unique_id=514395667]
+offset_left = 2924.0
+offset_top = -211.0
+offset_right = 3145.0
+offset_bottom = -104.0
+text = "This thing assembles 
+something needed to 
+unlock something idk"
+
+[node name="Player" parent="." unique_id=1924178428 instance=ExtResource("1_re6mb")]
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1392263526]
