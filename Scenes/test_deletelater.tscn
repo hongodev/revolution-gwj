@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://xd8c87mlbxu3"]
+
+[ext_resource type="Texture2D" uid="uid://y1bmnjxwduu0" path="res://icon.svg" id="1_46oip"]
+
+[node name="test-deletelater" type="Node2D" unique_id=1907006765]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=54726487]
+rotation = 2.449133
+texture = ExtResource("1_46oip")
