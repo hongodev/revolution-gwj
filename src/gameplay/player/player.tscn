@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://k81ieurh7usr"]
+
+[ext_resource type="Script" uid="uid://diqqwqck2qgqm" path="res://src/gameplay/player/player.gd" id="1_64h4j"]
+[ext_resource type="Texture2D" uid="uid://r3quy8sti3dy" path="res://asset/art/player/placeholder.png" id="1_kh5p4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2n1ao"]
+size = Vector2(64, 64)
+
+[node name="Player" type="CharacterBody2D" unique_id=1924178428]
+script = ExtResource("1_64h4j")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1081093664]
+shape = SubResource("RectangleShape2D_2n1ao")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2119389119]
+texture = ExtResource("1_kh5p4")
