@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-@export var max_speed = 300.0
+@export var max_speed = 900.0
 
 func _physics_process(delta: float) -> void:
 

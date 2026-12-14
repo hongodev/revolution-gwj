@@ -4,15 +4,14 @@
 [ext_resource type="Texture2D" uid="uid://cjsdqlk7i7ojp" path="res://asset/art/player/robot-sketch.png" id="2_64h4j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2n1ao"]
-size = Vector2(37, 99)
+size = Vector2(157, 461)
 
 [node name="Player" type="CharacterBody2D" unique_id=1924178428]
 script = ExtResource("1_64h4j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1081093664]
-position = Vector2(0.5, -0.5)
+position = Vector2(-2.5, -0.5)
 shape = SubResource("RectangleShape2D_2n1ao")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2119389119]
-scale = Vector2(0.2, 0.2)
 texture = ExtResource("2_64h4j")
