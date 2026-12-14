@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cyt2bluop0pmj"]
 
 [ext_resource type="Texture2D" uid="uid://ci5a6u1f6h1sg" path="res://asset/art/textures/internet/y2k_concrete.png" id="1_kxdfn"]
-[ext_resource type="PackedScene" uid="uid://k81ieurh7usr" path="res://src/gameplay/player/player.tscn" id="1_re6mb"]
+[ext_resource type="PackedScene" uid="uid://k81ieurh7usr" path="res://src/gameplay/player/player.tscn" id="2_kxdfn"]
 
 [node name="level_prototype" type="Node2D" unique_id=1971765820]
 
@@ -511,6 +511,4 @@ text = "This thing assembles
 something needed to 
 unlock something idk"
 
-[node name="Player" parent="." unique_id=1924178428 instance=ExtResource("1_re6mb")]
-
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1392263526]
+[node name="Player" parent="." unique_id=1924178428 instance=ExtResource("2_kxdfn")]
