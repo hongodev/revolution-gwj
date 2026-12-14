@@ -488,7 +488,7 @@ stretch_mode = 1
 [node name="TextEdit" type="TextEdit" parent="Texts" unique_id=459398960]
 offset_left = 1507.0
 offset_top = -154.0
-offset_right = 1681.0
+offset_right = 1687.0
 offset_bottom = -50.0
 text = "First the player learns 
 to open the door with
