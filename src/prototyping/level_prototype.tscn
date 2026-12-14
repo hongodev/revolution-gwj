@@ -512,3 +512,5 @@ something needed to
 unlock something idk"
 
 [node name="Player" parent="." unique_id=1924178428 instance=ExtResource("2_kxdfn")]
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=716147493]
