@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://do2gc8dtpbljg"]
 
 [ext_resource type="PackedScene" uid="uid://k81ieurh7usr" path="res://src/gameplay/player/player.tscn" id="1_l4v7s"]
+[ext_resource type="PackedScene" uid="uid://br0cio2e5b0d6" path="res://src/gameplay/prop/control_panel.tscn" id="2_8jwtq"]
 
 [node name="Main" type="Node2D" unique_id=1735274612]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=466912773]
+zoom = Vector2(0.255, 0.255)
 
 [node name="Player" parent="." unique_id=1924178428 instance=ExtResource("1_l4v7s")]
 position = Vector2(-133, 19)
+
+[node name="ControlPanel" parent="." unique_id=956608335 instance=ExtResource("2_8jwtq")]
+position = Vector2(260, -397)

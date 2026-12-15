@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://br0cio2e5b0d6"]
+
+[ext_resource type="Script" uid="uid://yjbdo5o5yqor" path="res://src/gameplay/interaction/interaction_area.gd" id="1_35yec"]
+[ext_resource type="Texture2D" uid="uid://byqp44tdub1at" path="res://asset/art/sprites/machines/panel-00.png" id="2_jk0fg"]
+[ext_resource type="Script" uid="uid://bbpt3mb7j7auh" path="res://src/gameplay/interaction/response/log_response.gd" id="3_p37f0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gtyke"]
+size = Vector2(300, 400)
+
+[node name="ControlPanel" type="Area2D" unique_id=956608335]
+script = ExtResource("1_35yec")
+metadata/_custom_type_script = "uid://yjbdo5o5yqor"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1182462851]
+shape = SubResource("RectangleShape2D_gtyke")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2005729887]
+texture = ExtResource("2_jk0fg")
+
+[node name="LogResponse" type="Node" parent="." unique_id=433615167]
+script = ExtResource("3_p37f0")
+output = "FUNCIONA!!!"
+metadata/_custom_type_script = "uid://bbpt3mb7j7auh"
