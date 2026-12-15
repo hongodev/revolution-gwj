@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://k81ieurh7usr" path="res://src/gameplay/player/player.tscn" id="1_l4v7s"]
 [ext_resource type="PackedScene" uid="uid://br0cio2e5b0d6" path="res://src/gameplay/prop/control_panel.tscn" id="2_8jwtq"]
+[ext_resource type="PackedScene" uid="uid://cp0g1nixyn6t5" path="res://src/ui/panel_layer.tscn" id="3_h7gx0"]
+[ext_resource type="Script" uid="uid://bnhc43cq50vtm" path="res://src/ui/panel_layer.gd" id="4_xijci"]
 
 [node name="Main" type="Node2D" unique_id=1735274612]
 
@@ -13,3 +15,7 @@ position = Vector2(-133, 19)
 
 [node name="ControlPanel" parent="." unique_id=956608335 instance=ExtResource("2_8jwtq")]
 position = Vector2(260, -397)
+
+[node name="PanelLayer" parent="." unique_id=1340459170 instance=ExtResource("3_h7gx0")]
+visible = false
+script = ExtResource("4_xijci")
