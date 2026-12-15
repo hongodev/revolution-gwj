@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cp0g1nixyn6t5"]
+
+[node name="PanelLayer" type="CanvasLayer" unique_id=1340459170]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=555813005]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 400
+theme_override_constants/margin_top = 200
+theme_override_constants/margin_right = 400
+theme_override_constants/margin_bottom = 200
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1506778222]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1551313210]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=450002282]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 50
+
+[node name="CheckButton" type="Button" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=1222891853]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+
+[node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=64112762]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="HSlider" type="VSlider" parent="MarginContainer/HBoxContainer/MarginContainer2" unique_id=1137362468]
+layout_mode = 2
+size_flags_horizontal = 1
+max_value = 10.0
