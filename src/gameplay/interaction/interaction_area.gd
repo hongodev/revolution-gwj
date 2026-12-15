@@ -9,11 +9,11 @@ func _ready() -> void:
 	body_entered.connect(_on_entered)
 	body_exited.connect(_on_exited)
 func _on_entered(body: Node2D) -> void:
-	if not body.is_in_group("player"): return
+	if not body == Game.player: return
 	for response in responses:
-		body.interaction.connect(response)
+		Signals.subscribe(body.interaction, response)
 
 func _on_exited(body: Node2D) -> void:
-	if not body.is_in_group("player"): return
+	if not body == Game.player: return
 	for response in responses:
-		body.interaction.disconnect(response)
+		Signals.unsubscribe(body.interaction, response)
