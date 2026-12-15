@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://yjbdo5o5yqor" path="res://src/gameplay/interaction/interaction_area.gd" id="1_35yec"]
 [ext_resource type="Texture2D" uid="uid://byqp44tdub1at" path="res://asset/art/sprites/machines/panel-00.png" id="2_jk0fg"]
-[ext_resource type="Script" uid="uid://bbpt3mb7j7auh" path="res://src/gameplay/interaction/response/log_response.gd" id="3_p37f0"]
 [ext_resource type="Script" uid="uid://hw6luhhdgnhp" path="res://src/gameplay/interaction/response/panel_response.gd" id="4_jk0fg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gtyke"]
@@ -17,11 +16,6 @@ shape = SubResource("RectangleShape2D_gtyke")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2005729887]
 texture = ExtResource("2_jk0fg")
-
-[node name="LogResponse" type="Node" parent="." unique_id=433615167]
-script = ExtResource("3_p37f0")
-output = "FUNCIONA!!!"
-metadata/_custom_type_script = "uid://bbpt3mb7j7auh"
 
 [node name="PanelResponse" type="Node" parent="." unique_id=1872027254]
 script = ExtResource("4_jk0fg")
