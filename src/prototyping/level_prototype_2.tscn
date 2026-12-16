@@ -3,12 +3,14 @@
 [ext_resource type="Texture2D" uid="uid://byotgfitjjobl" path="res://asset/art/textures/tile-00-gray.png" id="1_uhy6q"]
 [ext_resource type="Texture2D" uid="uid://b337f4cbef0t1" path="res://asset/art/sprites/level/wall-01.png" id="1_ybmri"]
 [ext_resource type="Texture2D" uid="uid://bmqko1w3ljvys" path="res://asset/art/sprites/machines/machine-00.png" id="2_ybmri"]
-[ext_resource type="Texture2D" uid="uid://b8ookdabsjgk5" path="res://asset/art/sprites/machines/conveyorbelt-00-straight.png" id="3_1othv"]
+[ext_resource type="Texture2D" uid="uid://yebrdfqmcm2r" path="res://asset/art/sprites/machines/conveyorbelt-01-straight.png" id="3_h8opo"]
 [ext_resource type="PackedScene" uid="uid://k81ieurh7usr" path="res://src/gameplay/player/player.tscn" id="3_y2por"]
 [ext_resource type="Texture2D" uid="uid://byqp44tdub1at" path="res://asset/art/sprites/machines/panel-00.png" id="4_3iml3"]
 [ext_resource type="Texture2D" uid="uid://cwnfqs7o6dtwr" path="res://asset/art/sprites/decor/light-00-red.png" id="5_y2por"]
-[ext_resource type="Texture2D" uid="uid://mf6isp3tjj3g" path="res://asset/art/sprites/machines/conveyorbelt-00-curve.png" id="6_h8opo"]
-[ext_resource type="Texture2D" uid="uid://ha6a45um3ex1" path="res://asset/art/sprites/decor/pipe-00.png" id="7_h8opo"]
+[ext_resource type="Texture2D" uid="uid://bdiqhh1t1acgi" path="res://asset/art/sprites/decor/pipe-01.png" id="6_uh8tl"]
+[ext_resource type="Texture2D" uid="uid://cv8mq2niidaqn" path="res://asset/art/sprites/machines/conveyorbelt-01-curve.png" id="7_oj05s"]
+[ext_resource type="Texture2D" uid="uid://bfhkqyng7yb1i" path="res://asset/art/sprites/machines/machine-01.png" id="8_oj05s"]
+[ext_resource type="Texture2D" uid="uid://230a76nte3rf" path="res://asset/art/sprites/decor/fan-00.png" id="11_noggu"]
 
 [node name="level_prototype_2" type="Node2D" unique_id=1207038745]
 
@@ -30,17 +32,22 @@ offset_bottom = 2038.0
 texture = ExtResource("1_uhy6q")
 stretch_mode = 1
 
-[node name="Conveyorbelt00Straight" type="Sprite2D" parent="level" unique_id=2045710919]
-position = Vector2(1021.5, -152)
-texture = ExtResource("3_1othv")
+[node name="Conveyorbelt01Straight" type="Sprite2D" parent="level" unique_id=1071999256]
+position = Vector2(1014.5, -70)
+texture = ExtResource("3_h8opo")
 
-[node name="Conveyorbelt00Straight2" type="Sprite2D" parent="level" unique_id=844534814]
-position = Vector2(2033, -138)
-texture = ExtResource("3_1othv")
+[node name="Conveyorbelt01Straight2" type="Sprite2D" parent="level" unique_id=1920624940]
+position = Vector2(2019.5, -67)
+texture = ExtResource("3_h8opo")
 
-[node name="Conveyorbelt00Straight4" type="Sprite2D" parent="level" unique_id=1803731407]
-position = Vector2(3290, 551)
-texture = ExtResource("3_1othv")
+[node name="Conveyorbelt01Straight3" type="Sprite2D" parent="level" unique_id=1016228238]
+position = Vector2(3048, -64)
+texture = ExtResource("3_h8opo")
+
+[node name="Conveyorbelt01Straight4" type="Sprite2D" parent="level" unique_id=1595128161]
+position = Vector2(3322, 212)
+rotation = 1.5707964
+texture = ExtResource("3_h8opo")
 
 [node name="Machine00" type="Sprite2D" parent="level" unique_id=1524266170]
 position = Vector2(511, -291)
@@ -58,29 +65,21 @@ texture = ExtResource("2_ybmri")
 position = Vector2(-187.5, -553)
 texture = ExtResource("5_y2por")
 
-[node name="Conveyorbelt00Curve" type="Sprite2D" parent="level" unique_id=198864851]
-position = Vector2(2938, -82)
-scale = Vector2(1.0416666, 1)
-texture = ExtResource("6_h8opo")
-
-[node name="Conveyorbelt00Curve2" type="Sprite2D" parent="level" unique_id=605546602]
-position = Vector2(2991.9998, 510.99994)
-rotation = 3.1244314
-scale = Vector2(1.0416666, 1)
-texture = ExtResource("6_h8opo")
-
-[node name="Conveyorbelt00Straight3" type="Sprite2D" parent="level" unique_id=2057470783]
-position = Vector2(2962, 222)
-rotation = 1.5707964
-texture = ExtResource("3_1othv")
-
 [node name="pipes" type="TextureRect" parent="level" unique_id=883878079]
 offset_left = -666.0
 offset_top = -792.0
 offset_right = 4240.0
 offset_bottom = -690.0
-texture = ExtResource("7_h8opo")
+texture = ExtResource("6_uh8tl")
 stretch_mode = 1
+
+[node name="Conveyorbelt01Curve" type="Sprite2D" parent="level" unique_id=2007225590]
+position = Vector2(3324, -66)
+texture = ExtResource("7_oj05s")
+
+[node name="Machine03" type="Sprite2D" parent="level" unique_id=1127758408]
+position = Vector2(-295, 714)
+texture = ExtResource("8_oj05s")
 
 [node name="Player" parent="." unique_id=1924178428 instance=ExtResource("3_y2por")]
 
@@ -90,3 +89,7 @@ zoom = Vector2(0.3, 0.3)
 [node name="Panel00" type="Sprite2D" parent="." unique_id=1919386434]
 position = Vector2(509, 485)
 texture = ExtResource("4_3iml3")
+
+[node name="Fan00" type="Sprite2D" parent="." unique_id=784352172]
+position = Vector2(2037, -454)
+texture = ExtResource("11_noggu")
